@@ -1,0 +1,66 @@
+:root {
+  --brand-green: #343B29;
+  --brand-green-hover: #4a543b;
+  --brand-light-green: #f4f6f1;
+  --glass-white: rgba(255, 255, 255, 0.9);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* Bubbly Card & Input Styling */
+.card {
+  border: none;
+  border-radius: 24px;
+  background: var(--glass-white);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(52, 59, 41, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.form-control, .form-select {
+  border-radius: 12px;
+  padding: 0.75rem 1.2rem;
+  border: 2px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--brand-green);
+  box-shadow: 0 0 0 4px rgba(52, 59, 41, 0.1);
+  outline: none;
+}
+
+/* Custom Buttons */
+.btn-bubbly {
+  background-color: var(--brand-green);
+  color: white;
+  border-radius: 50px;
+  padding: 10px 25px;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-bubbly:hover {
+  background-color: var(--brand-green-hover);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(52, 59, 41, 0.2);
+  color: white;
+}
+
+/* Sticky Navbar Customization */
+.custom-navbar {
+  background: var(--glass-white);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(52, 59, 41, 0.05);
+  z-index: 1000;
+}
+
+/* Smooth Section Padding */
+section {
+  padding: 80px 0;
+}
